@@ -1,3 +1,3 @@
 #### [Kenshin wiki](Home)
 
-* [Design](design)
+* [Design](design) (Chinese)
